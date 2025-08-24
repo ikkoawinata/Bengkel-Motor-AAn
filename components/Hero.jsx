@@ -497,7 +497,7 @@ import { useState } from "react";
 import ScrollToTop from "./ScrollToTop";
 
 const Hero = () => {
-  const images = Array.from({ length: 33 }, (_, i) => `/hero/img${i + 1}.WEBP`);
+  const images = Array.from({ length: 33 }, (_, i) => `/hero/img${i + 1}.jpg`);
 
   const [currentPage, setCurrentPage] = useState(1);
   const perPage = 15;
